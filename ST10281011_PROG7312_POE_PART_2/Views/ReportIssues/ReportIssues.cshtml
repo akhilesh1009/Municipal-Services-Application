@@ -1,0 +1,130 @@
+﻿@model ST10281011_PROG7312_POE_PART_2.Models.ReportIssues
+
+<div class="form-page">
+    <div class="form-container report-form">
+        <div class="form-hero">
+            <div class="form-icon-container">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+            </div>
+            <h1 class="form-title">Report an Issue</h1>
+            <p class="form-subtitle">Help us improve our services by reporting issues in your area</p>
+        </div>
+
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <form asp-action="ReportIssues" method="post" enctype="multipart/form-data" id="reportForm">
+
+            <div class="form-field">
+                <label asp-for="Location" class="form-label">
+                    <svg class="field-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    Location
+                </label>
+                <input asp-for="Location" class="form-input" placeholder="Enter the location of the issue" />
+                <span asp-validation-for="Location" class="form-error"></span>
+            </div>
+
+            <div class="form-field">
+                <label asp-for="Category" class="form-label">
+                    <svg class="field-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+                    </svg>
+                    Category
+                </label>
+                <select asp-for="Category" class="form-input">
+                    <option value="">-- Select a category --</option>
+                    <option>Water Supply</option>
+                    <option>Electricity & Power</option>
+                    <option>Road Maintenance</option>
+                    <option>Sanitation / Sewage</option>
+                    <option>Parks & Recreation</option>
+                    <option>Health & Hygiene</option>
+                </select>
+                <span asp-validation-for="Category" class="form-error"></span>
+            </div>
+
+            <div class="form-field">
+                <label asp-for="Description" class="form-label">
+                    <svg class="field-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+                    </svg>
+                    Description
+                </label>
+                <textarea asp-for="Description" class="form-textarea" rows="5" placeholder="Provide a detailed description of the issue"></textarea>
+                <span asp-validation-for="Description" class="form-error"></span>
+            </div>
+
+            <div class="form-field">
+                <label asp-for="PriorityLevel" class="form-label">
+                    <svg class="field-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9" />
+                    </svg>
+                    Priority Level
+                </label>
+                <select asp-for="PriorityLevel" class="form-input">
+                    <option value="">-- Select Priority Level --</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+                <span asp-validation-for="PriorityLevel" class="text-danger"></span>
+
+            </div>
+
+            <div class="form-field">
+                <label asp-for="FileUpload" class="form-label">
+                    <svg class="field-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                    </svg>
+                    Upload File
+                </label>
+
+                <div class="file-upload-wrapper">
+                    <input asp-for="FileUpload" type="file" class="form-file" id="fileInput" />
+
+                    <label for="fileInput" class="file-upload-label">
+                        <svg class="upload-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                        </svg>
+                        <span class="file-upload-text">Choose a file or drag it here</span>
+                    </label>
+
+                    <input type="text" id="selectedFileName" class="file-name-display" readonly value="No file selected" />
+
+                    <span asp-validation-for="FileUpload" class="form-error"></span>
+                </div>
+            </div>
+            <button type="submit" class="form-submit">
+                <span>Submit Report</span>
+                <svg class="submit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+            </button>
+        </form>
+
+        @if (ViewBag.SuccessMessage != null)
+        {
+            <div id="success" class="form-success-message">
+                <svg class="success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M5 13l4 4L19 7" />
+                </svg>
+                <span>@ViewBag.SuccessMessage</span>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

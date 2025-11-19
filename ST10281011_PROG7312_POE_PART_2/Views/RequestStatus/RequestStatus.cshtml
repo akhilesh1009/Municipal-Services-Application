@@ -1,0 +1,269 @@
+﻿@model List<ST10281011_PROG7312_POE_PART_2.Models.ReportIssues>
+
+@{
+    ViewData["Title"] = "Reported Issues";
+}
+<style>
+    .event-card::before {
+        display: none !important;
+    }
+
+    .event-card:hover::before {
+        transform: none !important;
+    }
+
+    .event-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    /* Style for status badge in top right corner */
+    .status-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        padding: 0.25rem 0.625rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        border-radius: 4px;
+        white-space: nowrap;
+    }
+</style>
+
+<div class="events-page">
+    <div class="events-split-container">
+        <aside class="events-sidebar" id="requestsSidebar">
+            <div class="sidebar-content">
+                <div class="events-hero">
+                    <div class="events-icon-container">
+                        <svg class="events-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path>
+                        </svg>
+                    </div>
+                    <h1 class="events-title">Order By</h1>
+                </div>
+
+                <div class="filter-section">
+                    <form method="get" class="filter-form">
+                        <div class="filter-group">
+                            <label for="sortOption" class="filter-label">
+                                <svg class="filter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h13M3 8h9m-9 4h6m4 0l4-4m0 0l4 4m-4-4v12"></path>
+                                </svg>
+                                Sort Reports
+                            </label>
+                            <select id="sortOption" name="sortOption" class="filter-select" onchange="this.form.submit()">
+                                <option value="">Default Order</option>
+                                <option value="HighToLow" selected="@(ViewBag.SortPriority == "HighToLow" ? "selected" : null)">Priority: High → Low</option>
+                                <option value="LowToHigh" selected="@(ViewBag.SortPriority == "LowToHigh" ? "selected" : null)">Priority: Low → High</option>
+                                <option value="NewestFirst" selected="@(ViewBag.SortDate == "NewestFirst" ? "selected" : null)">Date: Newest First</option>
+                                <option value="OldestFirst" selected="@(ViewBag.SortDate == "OldestFirst" ? "selected" : null)">Date: Oldest First</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="filterStatus" class="filter-label">
+                                <svg class="filter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                          d="M3 4h13M3 8h9m-9 4h6m4 0l4-4m0 0l4 4m-4-4v12"></path>
+                                </svg>
+                                Filter by Status
+                            </label>
+                            <select id="filterStatus" name="filterStatus" class="filter-select" onchange="this.form.submit()">
+                                <option value="All" selected="@(ViewBag.FilterStatus == "All" ? "selected" : null)">All</option>
+                                <option value="Pending" selected="@(ViewBag.FilterStatus == "Pending" ? "selected" : null)">Pending</option>
+                                <option value="In Review" selected="@(ViewBag.FilterStatus == "In Review" ? "selected" : null)">In Review</option>
+                                <option value="Completed" selected="@(ViewBag.FilterStatus == "Completed" ? "selected" : null)">Completed</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-actions">
+                            <button type="button" onclick="window.location.href='@Url.Action("RequestStatus")'" class="filter-button filter-button-secondary">
+                                <svg class="button-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                                </svg>
+                                Reset
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </aside>
+
+        <main class="events-content">
+            <div class="events-header">
+                <button class="header-sidebar-toggle" id="headerSidebarToggle" aria-label="Toggle sidebar">
+                    <svg class="header-toggle-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M11 19l-7-7 7-7m8 14l-7-7 7-7"></path>
+                    </svg>
+                    <span id="toggleButtonText">Hide Filters</span>
+                </button>
+
+                <h2 class="events-page-title">
+                    All Reported Issues
+                    @if (Model != null && Model.Any())
+                    {
+                        <span class="events-count">(@Model.Count @(Model.Count == 1 ? "issue" : "issues"))</span>
+                    }
+                </h2>
+            </div>
+
+            @if (Model == null || !Model.Any())
+            {
+                <div class="empty-state">
+                    <svg class="empty-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                    <h3 class="empty-title">No Issues Found</h3>
+                    <p class="empty-text">No service requests have been reported yet. Check back later or adjust your filters.</p>
+                </div>
+            }
+            else
+            {
+                <div class="events-grid">
+                    @foreach (var item in Model)
+                    {
+                        <div class="event-card" data-id="@item.UniqueId" style="@GetPriorityStyle(item.PriorityLevel)">
+                            <div class="event-header">
+                                <span class="event-category-badge" style="@GetPriorityBadgeStyle(item.PriorityLevel)">
+                                    <svg class="category-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                                    </svg>
+                                    @item.PriorityLevel Priority
+                                </span>
+
+                                <span class="status-badge" style="@GetStatusBadgeStyle(item.Status)">
+                                    <svg class="category-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    @item.Status
+                                </span>
+                            </div>
+
+                            <h3 class="event-name">@item.Category</h3>
+                            <p class="event-description">@item.Description</p>
+
+                            <div class="event-details">
+                                <div class="event-detail">
+                                    <svg class="detail-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                    <span>@item.Location</span>
+                                </div>
+
+                                <div class="event-detail">
+                                    <svg class="detail-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span>@item.DateTime.ToString("MMM dd, yyyy HH:mm")</span>
+                                </div>
+
+                                @if (!string.IsNullOrEmpty(item.FilePath))
+                                {
+                                    <div class="event-detail">
+                                        <svg class="detail-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"></path>
+                                        </svg>
+                                        <a href="@item.FilePath" target="_blank" style="color: var(--primary); text-decoration: none; font-weight: 500;">View Attachment</a>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </main>
+    </div>
+</div>
+
+<script src="~/js/requests.js"></script>
+
+@functions {
+    private string GetPriorityStyle(string priority)
+    {
+        return priority?.ToLower() switch
+        {
+            "high" => "border-left: 4px solid #dc2626;",
+            "medium" => "border-left: 4px solid #f59e0b;",
+            "low" => "border-left: 4px solid #059669;",
+            _ => ""
+        };
+    }
+
+    private string GetPriorityBadgeStyle(string priority)
+    {
+        return priority?.ToLower() switch
+        {
+            "high" => "background-color: rgba(220, 38, 38, 0.1); color: #dc2626;",
+            "medium" => "background-color: rgba(245, 158, 11, 0.1); color: #f59e0b;",
+            "low" => "background-color: rgba(5, 150, 105, 0.1); color: #059669;",
+            _ => ""
+        };
+    }
+
+    private string GetStatusBadgeStyle(string status)
+    {
+        return status?.ToLower() switch
+        {
+            "pending" => "background-color: rgba(245, 158, 11, 0.1); color: #f59e0b;",
+            "in review" => "background-color: rgba(59, 130, 246, 0.1); color: #3b82f6;",
+            "completed" => "background-color: rgba(16, 185, 129, 0.1); color: #10b981;",
+            _ => "background-color: rgba(107, 114, 128, 0.1); color: #6b7280;"
+        };
+    }
+}
+
+<script>
+        async function refreshStatuses() {
+        try {
+            const response = await fetch('/RequestStatus/RefreshStatuses');
+            if (!response.ok) return;
+
+            const updates = await response.json();
+
+            updates.forEach(u => {
+                // Find both status text and badge inside the card
+                const card = document.querySelector(`.event-card[data-id='${u.id}']`);
+                if (!card) return;
+
+                const statusText = card.querySelector('.status-text');
+                const statusBadge = card.querySelector('.status-badge');
+
+                if (statusText) statusText.textContent = u.status;
+                if (statusBadge) {
+                    // Update text content inside the badge
+                    statusBadge.lastChild.textContent = ` ${u.status}`;
+
+                    // Update colors dynamically (match your GetStatusBadgeStyle logic)
+                    if (u.status === "Pending") {
+                        statusBadge.style.backgroundColor = "rgba(245, 158, 11, 0.1)";
+                        statusBadge.style.color = "#f59e0b";
+                    } else if (u.status === "In Review") {
+                        statusBadge.style.backgroundColor = "rgba(59, 130, 246, 0.1)";
+                        statusBadge.style.color = "#3b82f6";
+                    } else if (u.status === "Completed") {
+                        statusBadge.style.backgroundColor = "rgba(16, 185, 129, 0.1)";
+                        statusBadge.style.color = "#10b981";
+                    } else {
+                        statusBadge.style.backgroundColor = "rgba(107, 114, 128, 0.1)";
+                        statusBadge.style.color = "#6b7280";
+                    }
+                }
+            });
+        } catch (err) {
+            console.error("Status refresh failed", err);
+        }
+    }
+
+
+    // Refresh every 30 seconds
+    setInterval(refreshStatuses, 10000);
+
+    // Also run once on page load
+    document.addEventListener("DOMContentLoaded", refreshStatuses);
+</script>

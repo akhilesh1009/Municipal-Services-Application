@@ -1,0 +1,223 @@
+﻿@model ST10281011_PROG7312_POE_PART_2.Models.LocalEventsViewModel
+
+@{
+    ViewData["Title"] = "Local Events";
+}
+
+<link rel="stylesheet" href="~/css/events.css" />
+
+<div class="events-page">
+    <!-- Removed the old filter toggle button that appeared when sidebar was collapsed -->
+
+    <div class="events-split-container">
+        <aside class="events-sidebar" id="eventsSidebar">
+            <!-- Removed the old sidebar collapse button from here -->
+
+            <div class="sidebar-content">
+                <div class="events-hero">
+                    <div class="events-icon-container">
+                        <svg class="events-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                    </div>
+                    <h1 class="events-title">Filters</h1>
+                </div>
+
+                <div class="filter-section">
+                    <form asp-action="Filter" method="get" class="filter-form">
+                        <div class="filter-group">
+                            <label for="category" class="filter-label">
+                                <svg class="filter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path>
+                                </svg>
+                                Category
+                            </label>
+                            <select id="category" name="category" class="filter-select">
+                                <option value="">All Categories</option>
+                                @foreach (var cat in Model.Categories)
+                                {
+                                    <option value="@cat">@cat</option>
+                                }
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="start" class="filter-label">
+                                <svg class="filter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                </svg>
+                                Start Date
+                            </label>
+                            <input type="date" id="start" name="start" class="filter-input" />
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="end" class="filter-label">
+                                <svg class="filter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                </svg>
+                                End Date
+                            </label>
+                            <input type="date" id="end" name="end" class="filter-input" />
+                        </div>
+
+                        <div class="filter-actions">
+                            <button type="submit" class="filter-button filter-button-primary">
+                                <svg class="button-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"></path>
+                                </svg>
+                                Apply
+                            </button>
+                            <button type="button" onclick="window.location.href='@Url.Action("LocalEvents")'" class="filter-button filter-button-secondary">
+                                <svg class="button-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                                </svg>
+                                Reset
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </aside>
+
+        <main class="events-content">
+            <div class="events-header">
+                <!-- Added new sidebar toggle button in the header on the left side -->
+                <button class="header-sidebar-toggle" id="headerSidebarToggle" aria-label="Toggle sidebar">
+                    <svg class="header-toggle-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M11 19l-7-7 7-7m8 14l-7-7 7-7"></path>
+                    </svg>
+                    <span id="toggleButtonText">Hide Sidebar</span>
+                </button>
+
+                <h2 class="events-page-title">Local Events & Announcements</h2>
+            </div>
+
+            @if (Model.Events == null || !Model.Events.Any())
+            {
+                <div class="empty-state">
+                    <svg class="empty-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path>
+                    </svg>
+                    <h3 class="empty-title">No Events Found</h3>
+                    <p class="empty-text">Try adjusting your filters or check back later for new events.</p>
+                </div>
+            }
+            else
+            {
+                @if (Model.RecommendedEvents != null && Model.RecommendedEvents.Any())
+                {
+                    <section class="recommended-section">
+
+                        <div class="section-divider">
+                            <span class="divider-text">Recommended For You</span>
+                        </div>
+
+                        <div class="events-grid">
+                            @foreach (var rec in Model.RecommendedEvents)
+                            {
+                                <div class="event-card recommended-card">
+                                    <div class="event-header">
+                                        <div class="event-category-badge">
+                                            <svg class="category-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path>
+                                            </svg>
+                                            @rec.Category
+                                        </div>
+                                    </div>
+
+                                    <h3 class="event-name">@rec.Name</h3>
+                                    <p class="event-description">@rec.Description</p>
+
+                                    <div class="event-details">
+                                        <div class="event-detail">
+                                            <svg class="detail-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                            </svg>
+                                            <span>@rec.Location</span>
+                                        </div>
+
+                                        <div class="event-detail">
+                                            <svg class="detail-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                                            </svg>
+
+                                            @if (rec.StartDate.Date == rec.EndDate.Date)
+                                            {
+                                                <span>@rec.StartDate.ToString("MMM dd yyyy")</span>
+                                            }
+                                            else
+                                            {
+                                                <span>@rec.StartDate.ToString("MMM dd yyyy") - @rec.EndDate.ToString("MMM dd yyyy")</span>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </section>
+
+                    <div class="section-divider">
+                        <span class="divider-text">All Events</span>
+                    </div>
+                }
+
+                <div class="events-grid">
+                    @foreach (var ev in Model.Events)
+                    {
+                        <div class="event-card">
+                            <div class="event-header">
+                                <div class="event-category-badge">
+                                    <svg class="category-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path>
+                                    </svg>
+                                    @ev.Category
+                                </div>
+                            </div>
+
+                            <h3 class="event-name">@ev.Name</h3>
+                            <p class="event-description">@ev.Description</p>
+
+                            <div class="event-details">
+                                <div class="event-detail">
+                                    <svg class="detail-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                    <span>@ev.Location</span>
+                                </div>
+
+                                <div class="event-detail">
+                                    <svg class="detail-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                                    </svg>
+
+                                    @if (ev.StartDate.Date == ev.EndDate.Date)
+                                    {
+                                        <span>@ev.StartDate.ToString("MMM dd yyyy")</span>
+                                    }
+                                    else
+                                    {
+                                        <span>@ev.StartDate.ToString("MMM dd yyyy") - @ev.EndDate.ToString("MMM dd yyyy")</span>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </main>
+    </div>
+</div>
+
+<script src="~/js/events.js"></script>

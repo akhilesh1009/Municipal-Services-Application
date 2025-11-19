@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_feedback_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_feedback_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_reportissues_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_reportissues_linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_reportissues_heap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_reportissues_heap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_category_stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_category_stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_category_hashset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_category_hashset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_localevents_sorteddictionaries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_localevents_sorteddictionaries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_reportstatus_graph_status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_reportstatus_graph_status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_reportissues_graphs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_reportissues_graphs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\datastructures\\custom_reportissues_avltree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\datastructures\\custom_reportissues_avltree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|c:\\users\\akhil\\source\\repos\\st10281011_prog7312_poe_part_2\\st10281011_prog7312_poe_part_2\\controllers\\requeststatuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF85F01A-3EFF-4DAC-B488-F9E4D108F51F}|ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2.csproj|solutionrelative:st10281011_prog7312_poe_part_2\\controllers\\requeststatuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1120,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:05:05.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Custom_ReportIssues_Heap.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_Heap.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_Heap.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_Heap.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_Heap.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAqwIIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:23:42.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Custom_ReportIssues_AVLTree.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_AVLTree.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_AVLTree.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_AVLTree.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_AVLTree.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAswPYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:23:27.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Custom_Category_Stack.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Category_Stack.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Category_Stack.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Category_Stack.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Category_Stack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:22:53.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Custom_Queue.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Queue.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Queue.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Queue.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Queue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:22:31.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Custom_LocalEvents_SortedDictionaries.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_LocalEvents_SortedDictionaries.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_LocalEvents_SortedDictionaries.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_LocalEvents_SortedDictionaries.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_LocalEvents_SortedDictionaries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:22:19.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Custom_Feedback_LinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Feedback_LinkedList.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Feedback_LinkedList.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Feedback_LinkedList.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Feedback_LinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:21:52.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Custom_ReportIssues_LinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_LinkedList.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_LinkedList.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_LinkedList.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_LinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:21:45.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RequestStatusController.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\Controllers\\RequestStatusController.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\Controllers\\RequestStatusController.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\Controllers\\RequestStatusController.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\Controllers\\RequestStatusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:04:37.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Custom_ReportStatus_Graph_Status.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportStatus_Graph_Status.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportStatus_Graph_Status.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportStatus_Graph_Status.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportStatus_Graph_Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:25:34.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Custom_ReportIssues_Graphs.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_Graphs.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_Graphs.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_Graphs.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_ReportIssues_Graphs.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:18:40.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Custom_Category_HashSet.cs",
+              "DocumentMoniker": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Category_HashSet.cs",
+              "RelativeDocumentMoniker": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Category_HashSet.cs",
+              "ToolTip": "C:\\Users\\akhil\\source\\repos\\ST10281011_PROG7312_POE_PART_2\\ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Category_HashSet.cs",
+              "RelativeToolTip": "ST10281011_PROG7312_POE_PART_2\\DataStructures\\Custom_Category_HashSet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:12:29.499Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

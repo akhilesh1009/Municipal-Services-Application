@@ -1,0 +1,111 @@
+﻿@model ST10281011_PROG7312_POE_PART_2.Models.Feedback
+
+<div class="form-page">
+    <div class="form-container report-form">
+        <div class="form-hero">
+            <div class="form-icon-container">
+                <!-- Feedback SVG icon -->
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path>
+                </svg>
+            </div>
+            <h1 class="form-title">Provide Feedback</h1>
+            <p class="form-subtitle">Share your thoughts or suggestions to help us improve our services</p>
+        </div>
+
+        <form asp-action="Feedback" method="post" id="feedbackForm">
+
+            <!-- Category Suggestions (Text Input) -->
+            <div class="form-field">
+                <label asp-for="CategorySuggestions" class="form-label">
+                    <svg class="field-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+                    </svg>
+                    Category Suggestions
+                </label>
+                <input asp-for="CategorySuggestions" class="form-input" placeholder="Suggest a new category" />
+            </div>
+
+            <!-- Rating (5-point Likert) -->
+            <div class="form-field">
+                <label asp-for="Rating" class="form-label">
+                    <svg class="field-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9h7l3-7z" />
+                    </svg>
+                    How would you rate our services?
+                </label>
+
+                <div class="likert-scale">
+                    @{
+                        var likertOptions = new[]
+                        {
+                            new { Value = 1, Label = "Very Dissatisfied" },
+                            new { Value = 2, Label = "Dissatisfied" },
+                            new { Value = 3, Label = "Neutral" },
+                            new { Value = 4, Label = "Satisfied" },
+                            new { Value = 5, Label = "Very Satisfied" }
+                            };
+                    }
+
+                    @foreach (var option in likertOptions)
+                    {
+                        <label class="likert-option">
+                            <input asp-for="Rating" type="radio" value="@option.Value" />
+                            <span>@option.Label</span>
+                        </label>
+                    }
+                </div>
+
+                <span asp-validation-for="Rating" class="form-error-message"></span>
+            </div>
+
+
+            <!-- Suggestions (Textarea) -->
+            <div class="form-field">
+                <label asp-for="Suggestions" class="form-label">
+                    <svg class="field-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+                    </svg>
+                    Additional Suggestions
+                </label>
+                <textarea asp-for="Suggestions" class="form-textarea" rows="5" placeholder="Share any thoughts or ideas"></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-buttons">
+                <!-- Submit Button -->
+                <button type="submit" class="form-submit">
+                    <span>Submit Feedback</span>
+                    <svg class="submit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </button>
+
+                <!-- Skip Button -->
+                <a asp-area="" asp-controller="Home" asp-action="Index" class="form-skip">
+                    <span>Skip</span>
+                    <svg class="submit-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </form>
+
+        @if (ViewBag.SuccessMessage != null)
+        {
+            <div id="success" class="form-success-message">
+                <svg class="success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                <span>@ViewBag.SuccessMessage</span>
+            </div>
+        }
+    </div>
+</div>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        // Scroll to top when the page loads
+        window.scrollTo({ top: 0, behavior: 'instant' });
+    </script>
+}
